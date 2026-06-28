@@ -1,3 +1,9 @@
+:root{
+    --grid-size: 70;
+    --grid-collumn: 16;
+}
+
+
 * {
     margin: 0;
     padding: 0;
@@ -14,8 +20,8 @@
 }
 
 #area {
-    width: 70vmin;
-    height: 70vmin;
+    width: calc(var(--grid-size) * 1vmin);
+    height: calc(var(--grid-size) * 1vmin);
     aspect-ratio: 1 /1;
     max-width: 1200px;
     max-height: 1200px;
@@ -26,6 +32,14 @@
     flex-wrap: wrap;
     align-items: flex-start;
 
-    border: 4px solid #333;
     background-color: #deefff;
+    box-shadow: 7px 7px 5px #00000078 ;
+}
+
+.cell{
+    width: calc((var(--grid-size) * 1vmin) / var(--grid-collumn));
+    height: calc((var(--grid-size) * 1vmin) / var(--grid-collumn));
+
+    border: 1px solid black;
+
 }
